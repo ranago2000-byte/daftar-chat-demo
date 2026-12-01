@@ -1,4 +1,4 @@
 FROM node:22-alpine
 WORKDIR /app
 COPY . .
-CMD ["node", "app-e0e906a6.txt"]
+CMD ["node", "app-b2-5fe45c0e.txt"]
